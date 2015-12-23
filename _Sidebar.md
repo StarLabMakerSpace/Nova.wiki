@@ -1,6 +1,6 @@
-[1.1 Mixly 安装](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.1-Mixly-%E5%AE%89%E8%A3%85)
+[1.1 Arduino 安装](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/1.1-Mixly-%E5%AE%89%E8%A3%85)
 
-[1.2 Mixly 基本操作](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Mixly-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
+[1.2 Arduino 基本操作](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Mixly-%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C)
 
 [2.1 Nova 主控板](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E4%B8%BB%E6%8E%A7%E6%9D%BF)
 
