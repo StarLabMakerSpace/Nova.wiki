@@ -18,7 +18,7 @@
 
 [2.8 Nova Light/光敏](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E5%85%89%E6%95%8F)
 
-[2.9 Nova Buzzer蜂鸣器](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%9C%82%E9%B8%A3%E5%99%A8)
+[2.9 Nova Buzzer/蜂鸣器](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%9C%82%E9%B8%A3%E5%99%A8)
 
 [2.10 Nova Ultrasonic/超声波](https://github.com/StarLabMakeSpace/Nova4Mixly/wiki/Nova-%E8%B6%85%E5%A3%B0%E6%B3%A2)
 
