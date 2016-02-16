@@ -11,7 +11,7 @@ A0、A1、A2、A3、S0、S1、S2、S3
 
 示例代码
 
-    以S0口为例Arduino IDE下的代码：
+以S0口为例Arduino IDE下的代码：
 
     /*
     Nova_Led
